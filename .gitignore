@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+
+data
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build and tools
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Outputs
+models/*.joblib
+outputs/figures/*.png
+outputs/reports/*.json
+outputs/reports/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
